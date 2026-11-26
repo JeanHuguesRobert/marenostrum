@@ -1,4 +1,5 @@
 ---
+last_modified_at: '2026-11-26'
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 license: CC BY-SA 4.0
@@ -130,6 +131,18 @@ The notion of "human in the loop" (HITL) in AI systems typically refers to the p
 > *A "human in the loop" provides a meaningful safety guarantee if and only if: (a) the human has the cognitive capacity to exercise genuine judgment; (b) the human has the political independence to act on that judgment without fear of reprisal; and (c) the human is accountable to the population affected by the AI system's outputs through a democratic mechanism.*
 
 Condition (c) is the condition that existing HITL frameworks do not address and that DHITL makes central.
+
+### 3.1.1 Skin in the Game and augmented sovereignty (26 November 2026)
+
+The Principal explicitly identifies *Skin in the Game* (Nassim Nicholas Taleb, 2018) as a justification for DHITL. The humans affected by computational decisions bear their lived consequences. Cognitive competence, ownership of compute or delegated operational authority does not by itself confer sovereign legitimacy over those affected.
+
+This is why the D in DHITL is **Democratic**, rather than merely distributed or human-supervised: oversight must be accountable to the affected humans, not merely exercised by a human operator. Exposure to consequences motivates inclusion and accountability; it does not replace the framework's one-person-one-vote invariant with a risk-weighted franchise.
+
+The Principal's humanist transhumanism regards cognitive prostheses as instruments for enlarging effective human freedom, individually and collectively, provided human sovereignty is preserved. A digital twin may enhance judgment without acquiring the political authority of its principal. A programmable, learning network may improve its own organization without acquiring the right to determine human ends.
+
+See [Rendre capable](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/noyau_doctrinal_rendre_capable.md) and [The Network is the Learning Computer](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/the_network_is_the_learning_computer.md). Reference: Taleb, N. N. (2018), *Skin in the Game: Hidden Asymmetries in Daily Life*.
+
+*Provenance: Principal's explicit clarification and synthesis assisted by ChatGPT (GPT-6.2), conversation of 25–26 November 2026; incorporation explicitly authorized on 26 November.*
 
 ### 3.2 The five-layer architecture
 
