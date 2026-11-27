@@ -9,6 +9,7 @@ classification_version: '1'
 classification_rule: agent-mandate
 classification_confidence: strong
 last_stamped_at: 2026-07-13T00:00:00.000Z
+last_modified_at: '2026-11-27'
 license: CC BY-SA 4.0
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 language: en
@@ -102,7 +103,7 @@ Use the following hierarchy when stabilizing content:
 2. source documents in `cogentia`, when the issue concerns method, pipeline, agents, corpus, continuations, or traceability;
 3. source documents in `FractaVolta`, when the issue concerns energy, compute, packets, gateways, technical architecture, or operational implementation;
 4. source documents in `barons-Mariani`, when the issue concerns patrimony, doctrine, long-form public reasoning, or institutional continuity;
-5. conversation material, only as temporary material unless explicitly stabilized;
+5. conversation material, as attributable research or a proposal within the standing editorial mandate; doctrinal adoption requires the Principal's decision;
 6. external sources, only when cited, dated, and evaluated.
 
 If a claim is not grounded, mark it as:
@@ -121,11 +122,11 @@ hypothesis
 
 This repository follows **Optimistic Mainline Governance** by reference, not by copying the doctrine here.
 
-Small direct commits to `main` are acceptable when explicitly authorized, scoped, reversible, inspectable by diff, and reported after completion.
+Small direct commits to `main` are acceptable under the standing editorial mandate or a specific authorization, when scoped, reversible, inspectable by diff, and reported after completion.
 
 Do not create a branch or PR by default. Use one only when explicit instruction, collaboration, repository protection, high risk, or genuine isolation value justifies it.
 
-Because Mare Nostrum concerns strategic, political, institutional and Mediterranean cooperation frames, use an issue, checkpoint, branch, PR, staged patch or human validation when a change could convert a scenario into doctrine, imply a partnership, create an institutional claim, alter a legal/political position, or affect several repositories.
+Because Mare Nostrum concerns strategic, political, institutional and Mediterranean cooperation frames, distinguish routine editorial propagation from doctrinal promotion, new institutional claims and external engagements. Seek substantive clarification from the Principal whenever the doctrinal effect is in doubt; use an issue, checkpoint, branch, PR or staged patch only for a concrete need, not simply because several repositories are involved.
 
 ## Editorial discipline
 
@@ -202,14 +203,16 @@ When working on Mare Nostrum, apply Cogentia principles:
 - conversation is not yet corpus;
 - trace is not yet decision;
 - derived product is not source;
-- stabilization requires explicit validation;
+- doctrinal promotion requires the Principal's decision; editorial stabilization within the standing mandate does not require per-file validation;
 - continuations must be marked;
 - objections must be preserved when relevant;
 - agents suggest and prepare, but do not decide.
 
 ## Agent permissions
 
-Agents may:
+**Principal decision, 2026-11-27:** apply the [standing public-Corpus editorial mandate](https://github.com/JeanHuguesRobert/cogentia/blob/main/instructions/AGENTS.policy-effects.md#standing-public-corpus-editorial-mandate--principal-decision-2026-11-27) and [doctrinal arbitration rule](https://github.com/JeanHuguesRobert/cogentia/blob/main/instructions/AGENTS.policy-epistemics.md#doctrinal-promotion-and-editorial-autonomy--principal-decision-2026-11-27). Within the effective mandate and authorized execution route, agents may edit, commit, push and publish ordinary public-Corpus corrections, research enrichments, attributed hypotheses, conceptual connections and faithful propagations without repeated per-file authorization. The Principal decides doctrinal promotion; whenever its nature or scope is in doubt, ask the substantive question before promoting. Faithful propagation of the clarified decision requires no further editorial approval. Preserve traceability, provenance, visibility and independent execution controls.
+
+Agents may also:
 
 - draft documents;
 - summarize existing material;
@@ -220,18 +223,12 @@ Agents may:
 - suggest links between repositories;
 - produce objections and risk analyses.
 
-Agents must not, without explicit human authorization:
-
-- publish;
-- send;
-- sign;
-- commit;
+Outside that standing editorial mandate, agents must obtain the applicable specific authorization before publishing or committing consequential changes, sending or signing communications or commitments, changing mandates, or disclosing protected material. Agents must not, without the requisite Principal decision and factual basis:
 - create official institutional claims;
 - state that a partnership exists;
 - state that a legal status has been obtained;
 - convert a scenario into doctrine;
-- remove uncertainty markers;
-- erase dissenting or cautionary notes.
+- remove material uncertainty markers or erase dissent merely to imply adoption or certainty.
 
 ## Required checks before stabilization
 
