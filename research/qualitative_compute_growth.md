@@ -40,6 +40,7 @@ provenance:
   origin_ref: unknown
   origin_date: unknown
   derived_from: []
+last_modified_at: '2026-11-27'
 ---
 
 
@@ -302,6 +303,16 @@ The hypothesis to test is:
 This is a Jevons-like possibility, not an asserted universal law.
 
 ---
+
+### Diffusion, BYOAI and the provisioning boundary (research complement, 2026-11-27)
+
+The [Cogentia territorial scaling model](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/ia_pour_tous_ia_pour_chacun.md#scalabilité-territoriale--du-prototype-jhn-à-la-diffusion-nationale-26-novembre-2026) complements the qualitative-growth thesis with a conditional quantitative sensitivity analysis. It separates hardware efficiency, algorithmic efficiency, workload growth, operational efficiency and net reuse of work. Adoption of interoperable services, adoption of persistent personal agents and demand actually served by a particular infrastructure are distinct quantities.
+
+[BYOAI](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/byoai_commons_service_protocol.md) changes the provisioning and funding boundary: a service may be distributed without its publisher buying all the inference used by its beneficiaries. In the reference model, if B is the fraction of comparable workload supplied outside a common pool, the pool bears (1-B) of that reference workload. This is neither a measure of aggregate energy saved nor an entitlement to share another person's resources. Reuse of common cognitive work changes total work; BYOAI changes who supplies it. These effects must not be counted twice.
+
+For a hypothetical population of 400,000 active personal twins in 2038, the central assumptions yield 19.9 kW of average reference-equivalent inference demand, or 1.99 kW for the common pool if B=90%. These are conditional average equivalents, not installed-power requirements, observed demand, or a forecast of the market for guaranteed inference. Local and common capacity may remain valuable for reserve, latency, confidentiality, portability and continuity even if commodity inference becomes abundant. Compare total cost and availability across provider failure and correlated peak scenarios, rather than dimensioning reserves from average throughput alone.
+
+See also the [Minitelia economic hypotheses and Reality Tests](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/annexes/2026-11-27-minitelia-hypotheses-et-epreuves.md) for the wider cost of cognitive access. The resulting hypotheses extend the empirical programme, not the adopted institutional or financial commitments.
 
 ## 10. Training and inference have different economic geometries
 
