@@ -357,7 +357,7 @@ Weselek, A., Ehmann, A., Zikeli, S., Lewandowski, I., Schindele, S., Högy, P., 
 
 *These documents link to this file:*
 - [Research Index — Cogentia](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/index.md)
-- MareNostrum
+- [MareNostrum](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/docs/marenostrum.md)
 - [Research Index — FractaVolta](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/index.md)
 - [Value-Shaped Solar and Containerized Compute](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/value_shaped_solar_and_containerized_compute.md)
 - [Concept Index — marenostrum](concepts.md)

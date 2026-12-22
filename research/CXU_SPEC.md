@@ -568,10 +568,10 @@ These belong in subsequent drafts, after the basic telemetry schema stabilises.
 - [Barons Mariani](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/README.md)
 - [Rendre capable — noyau doctrinal provisoire](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/noyau_doctrinal_rendre_capable.md)
 - [Research Index — Cogentia](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/index.md)
-- For researchers
+- [For researchers](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/docs/for-researchers.md)
 - [Fractanet — Generalized Control Planes for Heterogeneous Packet Networks](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/fractanet.md)
 - [FractaVolta](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/README.md)
-- MareNostrum
+- [MareNostrum](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/docs/marenostrum.md)
 - [Research Index — FractaVolta](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/index.md)
 - [Concept Index — marenostrum](concepts.md)
 - [CXU SPEC - moved](../CXU_SPEC.md)
